@@ -155,4 +155,4 @@ client.on('voiceStateUpdate', (oldState, newState) => {
 });
 
 // Paste your secret password between the quotes below!
-client.login('MTUzNzcxNzAwNDYzMzM4MjkzMg.GkC1mx.GJCD3mTHqzWPAFEytq7lAIOFYZnFaP6MPhPoPI');
+client.login(process.env.DISCORD_TOKEN);
